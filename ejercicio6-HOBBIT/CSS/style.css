@@ -1,0 +1,140 @@
+* {
+    padding: 0;
+    margin: 0;
+    border-collapse: collapse;
+}
+
+body {
+    width: 80%;
+    margin-inline: auto;
+    background-color: rgb(24, 23, 23);
+
+}
+
+
+
+header {
+    display: block;
+    margin-top: 25px;
+    background-image: url("../IMG/hobbit_bg.jpg");
+    /* background-repeat: no-repeat; */
+    background-size: cover;
+    /* width: 80%; */
+    height: 550px;
+    clip-path: polygon(0 0, 100% 0, 100% 91%, 0 100%);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+    padding-left: 550px;
+    color: white;
+    margin-inline: auto;
+}
+
+
+h1 {
+    color: white;
+    font-size: 60px;
+    /* text-align: center; */
+    padding-top: 300px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-right: 20px;
+}
+
+p {
+    /* text-align: center; */
+    /* color: rgb(128, 128, 128); */
+    font-weight: 100;
+}
+
+.pg {
+    background-color: rgb(174, 159, 26);
+    padding: 4px;
+    border-radius: 5px;
+    font-weight: 500;
+    color: rgb(87, 87, 87);
+    font-size: 20px;
+    margin-left: 20px;
+    vertical-align: super;
+
+}
+
+
+
+.titulo {
+    font-size: 40px;
+  
+
+}
+
+/* ************** mover icono corazón  ******************** */
+
+.like {
+    /* display: block; */
+    width: 20px;
+    /* padding-left: 500px; */
+    /* position: relative; */
+    /* top: 30px;
+    left: 20px; */
+}
+
+.likes {
+    font-size: 20px;
+   
+}
+
+/* ************************************************* */
+
+.dragon {
+    display: block;
+    width: 280px;
+    position: relative;
+    top: -220px;
+    left: 100px;
+    box-shadow: 4px 4px 7px rgb(155, 153, 153);
+    
+}
+
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    background-color: rgb(255, 255, 255);
+    margin-top: -50px;
+}
+
+
+
+.act,
+.adv,
+.fant{
+    background-color: rgb(185, 187, 189);
+    margin-top: 15px;
+    color: black;
+    padding: 8px;
+    border-radius: 20px;
+}
+
+
+
+.etiquetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: 140px;
+    /* border: 1px solid green; */
+    position: relative;
+    top: -200px;
+    left: 180px;
+}
+
+
+.parrafo{
+    margin-top: 70px;
+    margin-bottom: 30px;
+    padding: 10px 70px;
+    text-align: justify;
+    font-size: 20px;
+}
+
+.fotos {
+    margin-left: 60px;
+}
